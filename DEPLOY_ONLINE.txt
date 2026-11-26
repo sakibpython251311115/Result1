@@ -1,0 +1,15 @@
+ONLINE WEBSITE DEPLOYMENT (Render)
+
+1. Create a GitHub account and a new repository.
+2. Upload the extracted project files to that repository.
+3. Create an account at Render (render.com).
+4. Choose New > Web Service and connect your GitHub repository.
+5. Build command: pip install -r requirements.txt
+6. Start command: gunicorn app:app
+7. Choose a Python runtime and deploy.
+8. Render will provide a public URL after deployment.
+
+IMPORTANT:
+- The current app uses SQLite. On many cloud hosts, local files can be reset when the service restarts/redeploys.
+- For permanent online student records, use a managed PostgreSQL database and update the app's database connection before real use.
+- Do not upload real student personal information until login, access permissions, backups, and privacy/security protections are added.
